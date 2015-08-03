@@ -7,4 +7,4 @@ HERE , DATA CONTROLLER directly logs in with the provided credentials in .Pch fi
 
 This data controller directly logs in using :
 1. [ LogonHandler EnableLogOn]; 
-this method is invoked implicity,
+this method is invoked implicitly and handled automatically.
